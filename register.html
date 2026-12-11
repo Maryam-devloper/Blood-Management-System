@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Blood Donor Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="form-card">
+
+        <h1>Join Blood Donor Finder</h1>
+        <p>Be part of a community that saves lives.</p>
+
+        <form id="registerForm">
+
+            <label>How would you like to register?</label>
+
+            <div class="role-options">
+                <label class="role-option">
+                    <input type="radio" name="role"
+                           value="donor" checked>
+                    I want to donate blood
+                </label>
+
+                <label class="role-option">
+                    <input type="radio" name="role"
+                           value="requester">
+                    I need blood for someone
+                </label>
+            </div>
+
+            <label>Full Name</label>
+            <input type="text" id="full_name" required
+                   placeholder="Enter your full name">
+
+            <label>Email Address</label>
+            <input type="email" id="email" required
+                   placeholder="Enter your email">
+
+            <label>Password</label>
+            <input type="password" id="password"
+                   minlength="8" required
+                   placeholder="Minimum 8 characters">
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" required
+                   placeholder="Enter your phone number">
+
+            <label>City</label>
+            <select id="city" required>
+                <option value="">Select City</option>
+                <option>Karachi</option>
+                <option>Lahore</option>
+                <option>Islamabad</option>
+                <option>Rawalpindi</option>
+                <option>Wah Cantt</option>
+                <option>Faisalabad</option>
+                <option>Peshawar</option>
+                <option>Quetta</option>
+                <option>Hyderabad</option>
+            </select>
+
+            <div id="donorFields">
+
+                <label>Blood Group</label>
+                <select id="blood_group">
+                    <option value="">Select Blood Group</option>
+                    <option>A+</option>
+                    <option>A-</option>
+                    <option>B+</option>
+                    <option>B-</option>
+                    <option>AB+</option>
+                    <option>AB-</option>
+                    <option>O+</option>
+                    <option>O-</option>
+                </select>
+
+                <label class="consent">
+                    <input type="checkbox" id="consent">
+                    I agree to be contacted about blood donation requests.
+                </label>
+
+            </div>
+
+            <button type="submit">Create Account</button>
+
+            <p id="message"></p>
+            <p class="register-link">
+                Already registered?
+                <a href="login.html">Login here</a>
+            </p>
+
+        </form>
+
+    </div>
+</div>
+
+<script src="register.js"></script>
+
+</body>
+</html>

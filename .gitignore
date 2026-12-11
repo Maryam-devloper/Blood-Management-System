@@ -1,0 +1,23 @@
+# Database backups
+*.sql
+*.sql.gz
+
+# Private configuration
+.env
+.env.*
+db_online.php
+config.local.php
+
+# Temporary admin creation file
+create-admin-once.php
+
+# Logs
+*.log
+
+# Editor files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
